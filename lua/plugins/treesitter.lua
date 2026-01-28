@@ -1,10 +1,11 @@
 return {
-    "nvim-treesitter/nvim-treesitter",
+	"nvim-treesitter/nvim-treesitter",
+	branch = "master",
 	lazy = false,
 	build = ':TSUpdate',
 	event = { "BufReadPost", "BufNewFile" },
 	config = function()
-		require("nvim-treesitter").setup({
+		require("nvim-treesitter.configs").setup({
 			sync_install = false,
 			highlight = {
 				enable = true,

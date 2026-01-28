@@ -2,7 +2,7 @@ return {
 	cmd = { "gopls" },
 	filetypes = { "go", "gomod", "gowork", "gotmpl", "gosum" },
 	root_markers = { "go.mod", "go.work", ".git" },
-	settings = {                                         -- Settings for the language server
+	settings = {
 		gopls = {
 			gofumpt = true,
 			codelenses = {
